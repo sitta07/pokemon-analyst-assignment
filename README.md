@@ -35,7 +35,7 @@ graph TD
 
 ---
 
-## How to Run (วิธีการรันโปรเจกต์)
+## How to Run 
 
 You can run this project in two ways: using a standard **Local Python Environment** or via **Docker**.
 
