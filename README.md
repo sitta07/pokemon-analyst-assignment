@@ -2,7 +2,7 @@
 
 This repository contains the solution for the Data Analyst / ML Engineer take-home assignment. The project covers the end-to-end data lifecycle: Data Cleaning, Exploratory Data Analysis (EDA), Algorithmic Problem Solving, Machine Learning, and API Deployment.
 
-## 🧠 Project Pipeline Architecture
+## Project Pipeline Architecture
 
 The flowchart below illustrates the end-to-end data pipeline of this assignment, from raw data processing to the final Dockerized API deployment.
 
@@ -43,7 +43,7 @@ You can run this project in two ways: using a standard **Local Python Environmen
 
 **1. Clone the repository and navigate to the directory:**
 ```bash
-git clone <your-github-repo-url>
+git clone https://github.com/sitta07/pokemon-analyst-assignment.git
 cd pokemon-analyst-assignment
 ```
 
