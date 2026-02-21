@@ -40,3 +40,12 @@ stack-data==0.6.3
 tornado==6.5.4
 traitlets==5.14.3
 wcwidth==0.6.0
+fastapi
+uvicorn
+pydantic
+joblib
+pandas
+openpyxl
+scikit-learn
+matplotlib
+seaborn
