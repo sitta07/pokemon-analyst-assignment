@@ -19,5 +19,4 @@ __pycache__/
 ehthumbs.db
 Thumbs.db
 
-# (Optional) ถ้าไฟล์ Data ใหญ่เกิน 100MB ค่อยเอาคอมเมนต์ออก แต่ของข้อนี้เล็ก ปล่อยผ่านได้ครับ
 # data/
