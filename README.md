@@ -19,7 +19,7 @@ graph TD
 
     subgraph 3. MLOps & Deployment
         D -->|Best Model Extract| E[legendary_model.pkl <br> & feature_scaler.pkl]
-        E --> F[⚡ Q4: FastAPI Service <br> /predict_legendary Endpoint]
+        E --> F[Q4: FastAPI Service <br> /predict_legendary Endpoint]
         F -->|Containerization| G[Docker Container <br> Ready for Production]
     end
 ```
