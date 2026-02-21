@@ -97,3 +97,18 @@ docker run -p 8000:8000 pokemon-api
 
 Navigate to http://127.0.0.1:8000/docs to access the Swagger UI and test the /predict_legendary endpoint.
 
+**Example Test**
+```bash
+{
+  "hp": 106,
+  "attack": 110,
+  "defense": 90,
+  "special_attack": 154,
+  "special_defense": 90,
+  "speed": 130,
+  "total_points": 680,
+  "base_experience": 306,
+  "height": 20,
+  "weight": 1220
+}
+```
