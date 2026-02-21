@@ -77,6 +77,8 @@ uvicorn main:app --reload
 ```
 Once running, open your browser and go to http://127.0.0.1:8000/docs to test the API via the interactive Swagger UI.
 
+------
+
 ### Option 2: Docker (The Bonus / MLOps Way) 🐳
 If you have Docker installed, you can spin up the API server without setting up a local Python environment.
 
