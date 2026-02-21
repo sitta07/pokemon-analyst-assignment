@@ -32,7 +32,6 @@ class PokemonFeatures(BaseModel):
     weight: int
 
     class Config:
-        # ตัวอย่าง Input เพื่อให้พี่บิ๊กเทสต์ง่ายๆ ใน Swagger UI
         schema_extra = {
             "example": {
                 "hp": 106, "attack": 110, "defense": 90,
@@ -41,7 +40,7 @@ class PokemonFeatures(BaseModel):
             }
         }
 
-# 4. สร้าง POST Endpoint ตามโจทย์สั่ง
+# 4. สร้าง POST Endpoint 
 @app.post("/predict_legendary")
 async def predict_legendary(features: PokemonFeatures):
     try:
@@ -74,7 +73,7 @@ async def predict_legendary(features: PokemonFeatures):
     except Exception as e:
         raise HTTPException(status_code=500, detail=str(e))
 
-# Health check endpoint (แถมให้ดูโปร)
+# Health check endpoint 
 @app.get("/")
 def read_root():
     return {"status": "API is up and running. Send a POST request to /predict_legendary."}
